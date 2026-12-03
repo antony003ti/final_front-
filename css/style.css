@@ -1,0 +1,59 @@
+body {
+    background: #121212;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: #1db954;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+p {
+    max-width: 550px;
+    margin: 12px auto;
+    line-height: 1.5;
+    color: #ccc;
+}
+
+.foto-artista {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 15px auto;
+}
+
+.lista-artistas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.card {
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #fff;
+    width: 180px;
+}
+
+.card:hover {
+    background: #2a2a2a;
+}
+
+audio {
+    margin-top: 20px;
+}
